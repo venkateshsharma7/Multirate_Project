@@ -2,6 +2,8 @@
 
 A Q-learning agent that learns which **wavelet compression settings** to use for each type of sensor signal, trading compression ratio against reconstruction error. A React dashboard streams the agent's decisions live.
 
+**Live:** [multirate-project.onrender.com](https://multirate-project.onrender.com/)
+
 ## The problem
 
 Wearables and IoT nodes send signals with very different structure: a spiky ECG, a periodic accelerometer trace, a slowly drifting temperature. A single fixed compression setting is wasteful for some signals and lossy for others. This project lets an agent learn a policy per signal type.
